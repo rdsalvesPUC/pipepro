@@ -15,7 +15,7 @@ sequência de etapas (validação, transformação, filtro), e o pipeline pode s
 
 ## Vídeo de apresentação
 
-_Link do YouTube (não listado)_
+https://www.youtube.com/watch?v=gl6VzLeSZZc
 
 ## Instalação
 
